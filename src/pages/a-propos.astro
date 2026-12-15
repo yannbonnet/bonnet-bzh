@@ -2,9 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Bandeau from '../components/Bandeau.astro';
 
-// Pas de jobTitle : choix délibéré, la page ne nomme aucun employeur pour ne
-// pas se périmer (§6, CLAUDE.md) — le déclarer en données structurées
-// contredirait ce choix.
+// Poste actuel déclaré en jobTitle/worksFor, à tenir à jour avec le texte de
+// la page à chaque changement de fonction.
 const jsonLdPersonne = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -12,6 +11,12 @@ const jsonLdPersonne = {
   name: 'Yann Bonnet',
   mainEntityOfPage: 'https://bonnet.bzh/a-propos/',
   description: "Je contribue aux politiques publiques du numérique, de l’innovation, de la deeptech et de l’entrepreneuriat.",
+  jobTitle: 'Délégué général d’iMinEns',
+  worksFor: {
+    '@type': 'Organization',
+    name: 'iMinEns',
+    url: 'https://www.minesparis.psl.eu/innovation-valorisation/iminens/',
+  },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'ISEP' },
   sameAs: [
     'https://fr.linkedin.com/in/yannbonnet',
@@ -34,6 +39,11 @@ const jsonLdPersonne = {
     <p>
       Je contribue aux politiques publiques du numérique, de l’innovation, de la
       deeptech et de l’entrepreneuriat.
+    </p>
+    <p>
+      Je suis délégué général
+      d’<a href="https://www.minesparis.psl.eu/innovation-valorisation/iminens/">iMinEns</a>,
+      le hub d’innovation et d’entrepreneuriat de Mines Paris et de l’ENS.
     </p>
     <p>
       Cofondateur du Campus Cyber, j'en ai été directeur général délégué de 2021 à 2025.

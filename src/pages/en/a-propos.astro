@@ -2,9 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Bandeau from '../../components/Bandeau.astro';
 
-// No jobTitle: deliberate choice, the page names no employer so it doesn't
-// go stale (§6, CLAUDE.md) — declaring one in structured data would
-// contradict that choice.
+// Current position declared as jobTitle/worksFor; keep it in step with the
+// page text whenever the position changes.
 const jsonLdPersonne = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -12,6 +11,12 @@ const jsonLdPersonne = {
   name: 'Yann Bonnet',
   mainEntityOfPage: 'https://bonnet.bzh/en/a-propos/',
   description: 'I contribute to digital policy, innovation, deeptech and entrepreneurship.',
+  jobTitle: 'Délégué général (executive director) of iMinEns',
+  worksFor: {
+    '@type': 'Organization',
+    name: 'iMinEns',
+    url: 'https://www.minesparis.psl.eu/innovation-valorisation/iminens/',
+  },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'ISEP' },
   sameAs: [
     'https://fr.linkedin.com/in/yannbonnet',
@@ -33,6 +38,11 @@ const jsonLdPersonne = {
   <div class="corps-clair">
     <p>
       I contribute to digital policy, innovation, deeptech and entrepreneurship.
+    </p>
+    <p>
+      I am délégué général (executive director) of
+      <a href="https://www.minesparis.psl.eu/innovation-valorisation/iminens/">iMinEns</a>,
+      the innovation and entrepreneurship hub of Mines Paris and the École normale supérieure (ENS).
     </p>
     <p>
       Co-founder of Campus Cyber, I was its deputy CEO from 2021 to 2025. Before that, I was
