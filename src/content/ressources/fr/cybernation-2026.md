@@ -64,7 +64,7 @@ On ne rêve pas d’un métier qu’on n’a jamais vu ni entendu. Avant de
 choisir un métier, il faut pouvoir s’y imaginer. Dans la série, Madeleine négocie à Bruxelles,
 Claire gère la presse devant la prison et Alexandre répare les systèmes. Trois métiers, une mission.
 On est loin du geek à capuche. Ce sont des métiers de protection, et on y entre pour être utile. La
-France manque d’experts, et un rapport ne fait rêver personne. Une histoire peut faire ce qu’un rapport ne
+France manque de professionnels de la cyber, et un rapport ne fait rêver personne. Une histoire peut faire ce qu’un rapport ne
 fait pas. Elle donne envie d’en être. Si cette série fait naître des
 vocations, elle aura réussi.
 
