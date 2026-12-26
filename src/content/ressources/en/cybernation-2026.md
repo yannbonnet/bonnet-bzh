@@ -60,7 +60,7 @@ cybersecurity, when you win, nothing happens. That is why nobody knows these peo
 
 ## Jobs with meaning
 
-Nobody dreams of a job they have never seen or heard of. Imagination has real power. Before
+Nobody dreams of a job they have never seen or heard of. Before
 choosing a job, you have to be able to picture yourself in it. In the series, Madeleine negotiates in Brussels,
 Claire handles the press outside the prison and Alexandre repairs the systems. Three jobs, one mission.
 This is a long way from the hooded geek. These are jobs that protect, and people take them up to be
