@@ -82,7 +82,7 @@ const debutTitre = motsTitre.join(' ');
   <article>
     <Bandeau>
       <p class="surtitre">{labelType(type, lang)} · {annee}</p>
-      <h1>{debutTitre}{debutTitre ? ' ' : ''}<span class="fragment">{dernierMot}</span></h1>
+      <h1 class:list={[{ 'mot-seul': !debutTitre }]}>{debutTitre}{debutTitre ? ' ' : ''}<span class="fragment">{dernierMot}</span></h1>
       {sousTitre && <p class="chapeau">{sousTitre}</p>}
       <MetaBloc lang={lang} data={entry.data} />
     </Bandeau>
@@ -123,6 +123,12 @@ const debutTitre = motsTitre.join(' ');
      respiration après le bandeau, rien de plus — pas de fondu. */
   .corps-clair {
     padding-block-start: var(--espace-4);
+  }
+
+  /* Titre d'un seul mot long (« Cybernation ») : tient sur une ligne sur mobile
+     au lieu d'être coupé. Sans effet sur grand écran. */
+  h1.mot-seul {
+    font-size: min(var(--taille-h1-bandeau), 13vw);
   }
 
   .themes {

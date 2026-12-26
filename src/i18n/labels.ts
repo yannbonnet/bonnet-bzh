@@ -18,6 +18,7 @@ export const typeLabels: Record<Ressource['type'], Record<Lang, string>> = {
   cours: { fr: 'Cours', en: 'Course' },
   reference: { fr: 'Référence', en: 'Reference' },
   appel: { fr: 'Appel à engagements', en: 'Call for commitments' },
+  podcast: { fr: 'Podcast', en: 'Podcast' },
 };
 
 export const roleLabels: Record<

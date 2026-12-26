@@ -419,6 +419,15 @@ ol {
   margin-block-end: var(--espace-3);
 }
 
+/* Photo posée dans le corps d'une notice (![...](...) en Markdown) : Astro écrit
+   les dimensions réelles du fichier en attributs, à borner à la colonne. */
+.notice img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-block: var(--espace-3) var(--espace-1);
+}
+
 /* Façade cliquable : alternative à l'iframe posée directement (choix fait sur
    /communs/rapport-villani-2018/) — ici l'iframe ne se charge qu'au clic, pas
    de requête tierce avant interaction. Fond --ardoise plutôt qu'une vignette

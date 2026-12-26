@@ -32,7 +32,7 @@ const ressources = defineCollection({
 
     type: z.enum([
       'rapport', 'avis', 'note', 'article', 'tribune',
-      'guidelines', 'audition', 'entretien', 'cours', 'reference', 'appel',
+      'guidelines', 'audition', 'entretien', 'cours', 'reference', 'appel', 'podcast',
     ]),
 
     cadre: z.string(),
