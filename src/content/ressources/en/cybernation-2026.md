@@ -87,6 +87,6 @@ through to the negotiations in Brussels with the tech giants.
     <span class="video-facade-texte">« En France, nous sommes attaqués tous les jours par des cyberattaques »</span>
   </button>
 </div>
-<p class="video-legende">The 64’ debate on TV5MONDE, with Yann Bonnet and Tanguy Blum, posted on 8 December 2026 (in French).</p>
+<p class="video-legende">The 64’ debate on TV5MONDE, with Yann Bonnet and Tanguy Blum (co-author of the series), posted on 8 December 2026 (in French).</p>
 
 <script is:inline src="/scripts/video-facade.js"></script>
