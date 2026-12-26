@@ -69,7 +69,9 @@ vocations, it will have succeeded.
 
 ## Sovereignty means being able to say no
 
-It does not mean doing everything yourself. The series treats this as a subject in its own right, right
+It does not mean doing everything yourself, or depending on no one. It means knowing how to assess your
+dependencies, weigh them against each other and control their effects. Sovereignty begins where
+dependence is no longer something you simply endure. The series treats this as a subject in its own right, right
 through to the negotiations in Brussels with the tech giants.
 
 ## On TV5MONDE
