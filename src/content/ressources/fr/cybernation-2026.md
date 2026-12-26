@@ -33,7 +33,41 @@ resume: "Thriller audio en huit épisodes sur les agents, les hackeurs et les n�
 aVerifier: false
 ---
 
-TODO: rédiger la notice critique.
+Ce podcast fictionné est né d’une rencontre avec Bruno Laforestrie, directeur de Radio France Studios,
+quand je dirigeais le Campus Cyber. L’idée était de rendre la cyber populaire. J’ai contribué à ouvrir
+des portes, raconter des situations vécues sans trahir de secret.
+
+## Tout est inventé, mais tout semble vrai
+
+Même pour quelqu’un du métier. Tanguy Blum et Antoine Piombino, avec France Lanot, ont passé des mois à
+échanger avec les agents de l’ANSSI, de la DGSE et du COMCYBER. Ils ont voulu écrire depuis l’intérieur,
+sans hacker à capuche ni pluie de code vert. L’intrigue et les histoires d’amour sont romancées, et
+c’est leur talent de scénaristes. Les réflexes, les nuits blanches et les rapports de force ne le sont
+pas. Un hôpital attaqué à 2h du matin, ces nuits-là existent. La réalité a même rattrapé le scénario,
+avec le piratage de frigos de supermarchés cet automne. Aucun secret n’a été trahi. Et pourtant, nos
+familles comprennent enfin ce qu’on fait.
+
+## Du concret et des humains
+
+La cyber, ce ne sont pas que des écrans. C’est un hôpital, une prison, une voiture, un téléphone. Et
+derrière, ce sont des humains, ceux qui attaquent, ceux qui subissent et ceux qui défendent. Dans un
+hôpital attaqué, on ne sait plus quels médicaments ont été prescrits. Les défenseurs sont des gens
+comme tout le monde. Ils n’ont ni arme ni fausse identité, mais ils se relèvent la nuit et peuvent
+devenir des cibles. En cyber, quand on gagne, il ne se passe rien. C’est pour ça que personne ne
+connaît ces gens.
+
+## Des métiers qui ont du sens
+
+On ne rêve pas d’un métier qu’on n’a jamais vu ni entendu. Dans la série, Madeleine négocie à Bruxelles,
+Claire gère la presse devant la prison et Alexandre répare les systèmes. Trois métiers, une mission.
+On est loin du geek à capuche. Ce sont des métiers de protection, et on y entre pour être utile. La
+France manque d’experts, et un rapport ne fait rêver personne. Si cette série fait naître des
+vocations, elle aura réussi.
+
+## La souveraineté, c’est pouvoir dire non
+
+Ce n’est pas tout faire soi-même. La série en fait un vrai sujet, jusque dans les négociations à
+Bruxelles avec les géants du numérique.
 
 ## Sur TV5MONDE
 

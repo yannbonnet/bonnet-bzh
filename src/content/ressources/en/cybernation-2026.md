@@ -33,7 +33,41 @@ resume: "Eight-episode audio thriller about the officials, hackers and negotiato
 aVerifier: false
 ---
 
-TODO: rédiger la notice critique (traduction anglaise).
+This fiction podcast grew out of a meeting with Bruno Laforestrie, director of Radio France Studios,
+when I was running Campus Cyber. The idea was to make cybersecurity popular. I helped open doors and
+describe situations I had lived through, without betraying any secrets.
+
+## Everything is invented, yet everything seems real
+
+Even to someone from the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
+with staff at ANSSI (the French national cybersecurity agency), the DGSE (the French foreign intelligence
+service) and COMCYBER (the French military cyber command). They wanted to write from the inside, with no
+hooded hacker and no green code raining down. The plot and the love stories are fictional, and that is
+their talent as scriptwriters. The reflexes, the sleepless nights and the power struggles are not. A
+hospital under attack at 2 a.m., such nights do exist. Reality even caught up with the script this
+autumn, when supermarket fridges were hacked. No secret was betrayed. And yet our families finally
+understand what we do.
+
+## Real situations and real people
+
+Cybersecurity is not just about screens. It is a hospital, a prison, a car, a phone. And behind them are
+human beings, those who attack, those who suffer the attacks and those who defend. In a hospital under
+attack, nobody knows any more which medicines were prescribed. The defenders are ordinary people. They
+have no weapon and no false identity, but they get up in the night and can become targets. In
+cybersecurity, when you win, nothing happens. That is why nobody knows these people.
+
+## Jobs with meaning
+
+Nobody dreams of a job they have never seen or heard of. In the series, Madeleine negotiates in Brussels,
+Claire handles the press outside the prison and Alexandre repairs the systems. Three jobs, one mission.
+This is a long way from the hooded geek. These are jobs that protect, and people take them up to be
+useful. France is short of experts, and nobody dreams about a report. If this series inspires
+vocations, it will have succeeded.
+
+## Sovereignty means being able to say no
+
+It does not mean doing everything yourself. The series treats this as a subject in its own right, right
+through to the negotiations in Brussels with the tech giants.
 
 ## On TV5MONDE
 
