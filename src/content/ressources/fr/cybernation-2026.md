@@ -5,7 +5,7 @@ annee: 2026
 dateExacte: "2026-11-26"
 dateNotice: "2026-12"
 type: podcast
-cadre: "France Inter et Radio France Studios, avec le soutien du programme TalCyb (France 2030)"
+cadre: "France Inter et Radio France Studios"
 volume: "8 épisodes d'environ 30 minutes"
 externe: false
 role: contributeur
