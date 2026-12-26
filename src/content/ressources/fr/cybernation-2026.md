@@ -82,9 +82,9 @@ Bruxelles avec les géants du numérique.
 <p class="video-legende">Sur le plateau de TV5MONDE, décembre 2026.</p>
 
 <div class="video">
-  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="« En France, nous sommes attaqués tous les jours par des cyberattaques »">
+  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="« Hackeurs, espions, IA, la cyberguerre a-t-elle déjà commencé ? »">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-    <span class="video-facade-texte">« En France, nous sommes attaqués tous les jours par des cyberattaques »</span>
+    <span class="video-facade-texte">« Hackeurs, espions, IA, la cyberguerre a-t-elle déjà commencé ? »</span>
   </button>
 </div>
 <p class="video-legende">Le débat du 64’ sur TV5MONDE, avec Yann Bonnet et Tanguy Blum (co-auteur de la série), mis en ligne le 8 décembre 2026.</p>
