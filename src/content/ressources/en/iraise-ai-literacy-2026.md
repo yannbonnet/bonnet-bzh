@@ -30,4 +30,27 @@ resume: "Report by the iRAISE coalition on teaching digital and AI literacy in s
 aVerifier: false
 ---
 
-TODO: write the critical notice.
+This report was published in November 2026 at the Paris Peace Forum. It is too early to judge its
+effects, and it would be dishonest to pretend otherwise.
+
+**What the text argues.** AI should support teachers, not replace them. Human relationships remain
+a condition for learning. The first PISA data also call for caution, since 15-year-olds who do not
+use chatbots for schoolwork generally do better than those who do. These data do not prove cause
+and effect, and the report says so.
+
+**What the comparison shows.** France, Canada, Egypt and Qatar have very different models. In all
+four, equipment and content were not enough. The trust of teachers, parents and local organisations
+matters as much as policy choices. Training remains a weak point. According to the OECD’s TALIS 2024
+survey, three in four lower-secondary teachers who do not use AI say they lack the skills to do so.
+The [*Jules Ferry 3.0*](/en/commons/cnnum-jules-ferry-3-0-2014/) report already pointed to this
+bottleneck in 2014.
+
+**What remains fragile.** Children, adolescents and parents were not consulted directly. No
+low-income country is included. Much of the quantitative evidence rests on correlations.
+
+**What to watch.** We propose a free international foundation in AI training, with a public
+certification modelled on Pix (France’s public digital skills certification). France could be the
+first pilot. Yet the French experience calls for modesty. In late 2023, Pix+ Édu, the version for
+teachers, was offered to about 900,000 people. Just over 20,000 completed the first module within
+six weeks, or about 2%. Without a pilot country, lasting funding and time set aside for teachers,
+this proposal will remain one more good idea.
