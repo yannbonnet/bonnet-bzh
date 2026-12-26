@@ -42,11 +42,11 @@ TODO: rédiger la notice critique.
 <p class="video-legende">Sur le plateau de TV5MONDE, décembre 2026.</p>
 
 <div class="video">
-  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="Cybernation sur TV5MONDE, avec Yann Bonnet">
+  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="« En France, nous sommes attaqués tous les jours par des cyberattaques »">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-    <span class="video-facade-texte">Cybernation sur TV5MONDE, avec Yann Bonnet</span>
+    <span class="video-facade-texte">« En France, nous sommes attaqués tous les jours par des cyberattaques »</span>
   </button>
 </div>
-<p class="video-legende">Émission de TV5MONDE consacrée à la série, décembre 2026.</p>
+<p class="video-legende">Le débat du 64’ sur TV5MONDE, avec Yann Bonnet, mis en ligne le 8 décembre 2026. Il porte sur les cyberattaques qui visent la France.</p>
 
 <script is:inline src="/scripts/video-facade.js"></script>

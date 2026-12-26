@@ -42,11 +42,11 @@ TODO: rédiger la notice critique (traduction anglaise).
 <p class="video-legende">On the TV5MONDE set, December 2026.</p>
 
 <div class="video">
-  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="Cybernation on TV5MONDE, with Yann Bonnet">
+  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="« En France, nous sommes attaqués tous les jours par des cyberattaques »">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-    <span class="video-facade-texte">Cybernation on TV5MONDE, with Yann Bonnet</span>
+    <span class="video-facade-texte">« En France, nous sommes attaqués tous les jours par des cyberattaques »</span>
   </button>
 </div>
-<p class="video-legende">TV5MONDE programme about the series, December 2026 (in French).</p>
+<p class="video-legende">The 64’ debate on TV5MONDE, with Yann Bonnet, posted on 8 December 2026 (in French). It is about the cyberattacks targeting France.</p>
 
 <script is:inline src="/scripts/video-facade.js"></script>
