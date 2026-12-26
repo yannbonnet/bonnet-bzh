@@ -35,8 +35,7 @@ aVerifier: false
 
 This fiction podcast grew out of a meeting with Bruno Laforestrie, director of Radio France Studios,
 when I was running Campus Cyber. The idea was to make cybersecurity popular. I helped open doors and
-explain what these jobs are like day to day. The talent of scriptwriters
-Tanguy Blum and Antoine Piombino makes it an incredibly effective series. That is the power of
+explain what these jobs are like day to day. Fiction did the rest. That is the power of
 imagination.
 
 ## Everything is invented, yet everything seems real
