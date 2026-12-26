@@ -60,7 +60,7 @@ connaît ces gens.
 
 ## Des métiers qui ont du sens
 
-On ne rêve pas d’un métier qu’on n’a jamais vu ni entendu. L’imaginaire a un vrai pouvoir. Avant de
+On ne rêve pas d’un métier qu’on n’a jamais vu ni entendu. Avant de
 choisir un métier, il faut pouvoir s’y imaginer. Dans la série, Madeleine négocie à Bruxelles,
 Claire gère la presse devant la prison et Alexandre répare les systèmes. Trois métiers, une mission.
 On est loin du geek à capuche. Ce sont des métiers de protection, et on y entre pour être utile. La
