@@ -1,0 +1,86 @@
+---
+titre: "Cybernation"
+sousTitre: "[Audio drama on French cyber defence, France Inter, in French]"
+annee: 2026
+dateExacte: "2026-11-26"
+dateNotice: "2026-12"
+type: podcast
+cadre: "France Inter and Radio France Studios"
+volume: "8 episodes of about 30 minutes"
+externe: false
+role: contributeur
+coAuteurs:
+  - "Tanguy Blum (creator and writer)"
+  - "Antoine Piombino (writer)"
+  - "France Lanot (contributing writer)"
+  - "Baptiste Guiton (director)"
+  - "Bruno Laforestrie (original idea and production)"
+langueDocument: fr
+groupe: cybernation-2026
+themes:
+  - cybersecurite
+  - souverainete
+  - education
+lienCanonique: "https://www.radiofrance.fr/franceinter/podcasts/cybernation"
+liensComplementaires:
+  - url: "https://radiofrance.com/sites/default/files/press_releases/primp17788.pdf"
+    label: "Radio France press kit (PDF, in French)"
+    type: page
+  - url: "https://evolution.campuscyber.fr/files/TAL-CYB.pdf"
+    label: "Overview of the TalCyb programme (PDF, in French)"
+    type: page
+resume: "Eight-episode audio thriller about the officials, hackers and negotiators of French cyber defence, written after several months of immersion, notably at ANSSI (the French national cybersecurity agency)."
+aVerifier: false
+---
+
+This fiction podcast grew out of a meeting with Bruno Laforestrie, director of Radio France Studios,
+when I was running Campus Cyber. The idea was to make cybersecurity popular. I helped open doors and
+describe situations I had lived through, without betraying any secrets.
+
+## Everything is invented, yet everything seems real
+
+Even to someone from the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
+with staff at ANSSI (the French national cybersecurity agency), the DGSE (the French foreign intelligence
+service) and COMCYBER (the French military cyber command). They wanted to write from the inside, with no
+hooded hacker and no green code raining down. The plot and the love stories are fictional, and that is
+their talent as scriptwriters. The reflexes, the sleepless nights and the power struggles are not. A
+hospital under attack at 2 a.m., such nights do exist. Reality even caught up with the script this
+autumn, when supermarket fridges were hacked. No secret was betrayed. And yet our families finally
+understand what we do.
+
+## Real situations and real people
+
+Cybersecurity is not just about screens. It is a hospital, a prison, a car, a phone. And behind them are
+human beings, those who attack, those who suffer the attacks and those who defend. In a hospital under
+attack, nobody knows any more which medicines were prescribed. The defenders are ordinary people. They
+have no weapon and no false identity, but they get up in the night and can become targets. In
+cybersecurity, when you win, nothing happens. That is why nobody knows these people.
+
+## Jobs with meaning
+
+Nobody dreams of a job they have never seen or heard of. In the series, Madeleine negotiates in Brussels,
+Claire handles the press outside the prison and Alexandre repairs the systems. Three jobs, one mission.
+This is a long way from the hooded geek. These are jobs that protect, and people take them up to be
+useful. France is short of experts, and nobody dreams about a report. If this series inspires
+vocations, it will have succeeded.
+
+## Sovereignty means being able to say no
+
+It does not mean doing everything yourself. The series treats this as a subject in its own right, right
+through to the negotiations in Brussels with the tech giants.
+
+## On TV5MONDE
+
+![Selfie of three smiling people on a television set, with Yann Bonnet in the centre. Behind them, a screen about cybersecurity.](../../../assets/cybernation/plateau-tv5monde.jpeg)
+
+<p class="video-legende">On the TV5MONDE set, December 2026.</p>
+
+<div class="video">
+  <button type="button" class="video-facade" data-video-facade data-video-id="hitY9hqd9YQ" data-video-titre="« En France, nous sommes attaqués tous les jours par des cyberattaques »">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+    <span class="video-facade-texte">« En France, nous sommes attaqués tous les jours par des cyberattaques »</span>
+  </button>
+</div>
+<p class="video-legende">The 64’ debate on TV5MONDE, with Yann Bonnet, posted on 8 December 2026 (in French). It is about the cyberattacks targeting France.</p>
+
+<script is:inline src="/scripts/video-facade.js"></script>
