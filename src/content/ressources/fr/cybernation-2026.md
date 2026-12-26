@@ -35,7 +35,7 @@ aVerifier: false
 
 Ce podcast fictionné est né de ma rencontre avec Bruno Laforestrie, directeur de Radio France Studios,
 quand je dirigeais le Campus Cyber. L’effet recherché était de rendre la cyber populaire
-et de rendre ses métiers désirables. J’ai contribué à ouvrir
+et ses métiers désirables. J’ai contribué à ouvrir
 des portes à l’équipe et à expliquer le quotidien de ces métiers. La fiction a fait le reste. C’est tout le pouvoir de
 l’imaginaire.
 
