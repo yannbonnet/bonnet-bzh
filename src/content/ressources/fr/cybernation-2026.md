@@ -35,7 +35,9 @@ aVerifier: false
 
 Ce podcast fictionné est né d’une rencontre avec Bruno Laforestrie, directeur de Radio France Studios,
 quand je dirigeais le Campus Cyber. L’idée était de rendre la cyber populaire. J’ai contribué à ouvrir
-des portes, raconter des situations vécues sans trahir de secret.
+des portes, raconter des situations vécues sans trahir de secret. Le talent des scénaristes
+Tanguy Blum et Antoine Piombino en fait une série incroyablement efficace. C’est tout le pouvoir de
+l’imaginaire.
 
 ## Tout est inventé, mais tout semble vrai
 
