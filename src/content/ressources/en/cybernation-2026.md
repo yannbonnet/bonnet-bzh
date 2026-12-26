@@ -33,7 +33,7 @@ resume: "Eight-episode audio thriller about the officials, hackers and negotiato
 aVerifier: false
 ---
 
-This fiction podcast grew out of a meeting with Bruno Laforestrie, director of Radio France Studios,
+This fiction podcast grew out of my meeting with Bruno Laforestrie, director of Radio France Studios,
 when I was running Campus Cyber. The idea was to make cybersecurity popular. I helped open doors and
 explain what these jobs are like day to day. Fiction did the rest. That is the power of
 imagination.
