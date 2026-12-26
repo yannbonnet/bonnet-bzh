@@ -81,6 +81,6 @@ Bruxelles avec les géants du numérique.
     <span class="video-facade-texte">« En France, nous sommes attaqués tous les jours par des cyberattaques »</span>
   </button>
 </div>
-<p class="video-legende">Le débat du 64’ sur TV5MONDE, avec Yann Bonnet, mis en ligne le 8 décembre 2026. Il porte sur les cyberattaques qui visent la France.</p>
+<p class="video-legende">Le débat du 64’ sur TV5MONDE, avec Yann Bonnet et Tanguy Blum, mis en ligne le 8 décembre 2026.</p>
 
 <script is:inline src="/scripts/video-facade.js"></script>
