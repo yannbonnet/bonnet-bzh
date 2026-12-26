@@ -46,8 +46,7 @@ Même pour quelqu’un du métier. Tanguy Blum et Antoine Piombino, avec France 
 sans hacker à capuche ni pluie de code vert. L’intrigue et les histoires d’amour sont romancées, et
 c’est leur talent de scénaristes. Les réflexes, les nuits blanches et les rapports de force ne le sont
 pas. Un hôpital attaqué à 2h du matin, ces nuits-là existent. La réalité a même rattrapé le scénario,
-avec le piratage de frigos de supermarchés cet automne. Aucun secret n’a été trahi. Et pourtant, nos
-familles comprennent enfin ce qu’on fait.
+avec le piratage de frigos de supermarchés cet automne. Nos familles comprennent enfin ce qu’on fait.
 
 ## Du concret et des humains
 

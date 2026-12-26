@@ -47,8 +47,7 @@ service) and COMCYBER (the French military cyber command). They wanted to write 
 hooded hacker and no green code raining down. The plot and the love stories are fictional, and that is
 their talent as scriptwriters. The reflexes, the sleepless nights and the power struggles are not. A
 hospital under attack at 2 a.m., such nights do exist. Reality even caught up with the script this
-autumn, when supermarket fridges were hacked. No secret was betrayed. And yet our families finally
-understand what we do.
+autumn, when supermarket fridges were hacked. Our families finally understand what we do.
 
 ## Real situations and real people
 
