@@ -69,7 +69,9 @@ vocations, elle aura réussi.
 
 ## La souveraineté, c’est pouvoir dire non
 
-Ce n’est pas tout faire soi-même. La série en fait un vrai sujet, jusque dans les négociations à
+Ce n’est pas tout faire soi-même, ni ne dépendre de personne. C’est savoir qualifier ses dépendances,
+les arbitrer et en maîtriser les effets. La souveraineté commence là où la dépendance cesse d’être
+subie. La série en fait un vrai sujet, jusque dans les négociations à
 Bruxelles avec les géants du numérique.
 
 ## Sur TV5MONDE
