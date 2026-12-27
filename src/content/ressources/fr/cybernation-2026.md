@@ -40,9 +40,9 @@ des portes de l’écosystème cyber à l’équipe, à raconter des anecdotes e
 de ces métiers. La fiction a fait le reste. C’est tout le pouvoir de
 l’imaginaire.
 
-## Tout est inventé, mais tout semble vrai
+## Tout est inventé, mais tout semble vrai,
 
-Même pour un professionnel du domaine. Tanguy Blum et Antoine Piombino, avec France Lanot, ont passé des mois à
+même pour un professionnel du domaine. Tanguy Blum et Antoine Piombino, avec France Lanot, ont passé des mois à
 échanger avec les agents de l’ANSSI, de la DGSE et du COMCYBER. Ils ont voulu écrire depuis l’intérieur,
 sans hacker à capuche ni pluie de code vert. L’intrigue et les histoires d’amour sont romancées, et
 c’est leur talent de scénaristes. Les réflexes, les nuits blanches et les rapports de force ne le sont
@@ -71,7 +71,9 @@ La France manque de professionnels de la cyber. En 2022, j’ai défendu une id�
 France 2030 « Compétences et métiers d’avenir ». Donner plus de moyens aux universités ne sert à rien si
 personne ne s’inscrit aux formations. Il faut aussi travailler l’imaginaire. Le projet, TalCyb, a été
 retenu. Porté par un consortium coordonné par le Campus Cyber et soutenu par France 2030 et l’Union
-européenne, il a financé notamment une partie de cette série.
+européenne, il a contribué à financer en partie cette série, des actions de sensibilisation et
+d’orientation auprès des collégiens et des lycéens, et la création de nouvelles formations à
+l’université.
 
 J’ai écrit des notes, des rapports sur le sujet, et je sais qu’un rapport donne rarement envie de changer de
 métier. Une série peut le faire. Et c’est le service public qui la porte. Radio France s’adresse à tout
