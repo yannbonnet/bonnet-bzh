@@ -53,7 +53,8 @@ de ceux qui travaillent dans la cyber comprennent enfin leur métier.
 
 La cyber, ce ne sont pas que des écrans. C’est un hôpital, une prison, une voiture, un frigo. Et
 derrière, ce sont des humains, ceux qui attaquent, ceux qui subissent et ceux qui défendent. Dans un
-hôpital attaqué, on ne sait plus quels médicaments ont été prescrits. Les défenseurs sont des gens
+hôpital attaqué, quelques minutes après, on ne sait plus quels traitements ont été prescrits. Les
+conséquences peuvent être dramatiques. Les défenseurs sont des gens
 comme tout le monde. Ils n’ont ni arme ni fausse identité, mais ils se relèvent la nuit et peuvent
 devenir des cibles. En cyber, quand on gagne, il ne se passe rien. C’est pour ça que personne ne
 connaît ces gens.

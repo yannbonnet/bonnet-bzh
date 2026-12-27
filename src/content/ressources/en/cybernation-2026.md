@@ -55,7 +55,8 @@ who work in cybersecurity finally understand their job.
 Cybersecurity is not just about screens. It is a hospital, a prison, a car, a
 fridge. And behind them are
 human beings, those who attack, those who suffer the attacks and those who defend. In a hospital under
-attack, nobody knows any more which medicines were prescribed. The defenders are ordinary people. They
+attack, within minutes, nobody knows any more which treatments were prescribed. The consequences can
+be dramatic. The defenders are ordinary people. They
 have no weapon and no false identity, but they get up in the night and can become targets. In
 cybersecurity, when you win, nothing happens. That is why nobody knows these people.
 
