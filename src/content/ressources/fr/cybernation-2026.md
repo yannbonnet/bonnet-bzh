@@ -81,7 +81,8 @@ le monde, bien au-delà des spécialistes. Si cette série fait naître des voca
 
 Ce n’est pas tout faire soi-même, ni ne dépendre de personne. C’est savoir qualifier ses dépendances,
 les arbitrer et en maîtriser les effets. La souveraineté commence là où la dépendance cesse d’être
-subie. La série en fait un vrai sujet, jusque dans les négociations à
+subie. Elle se joue aussi dans l’économie. Une startup qui ne trouve pas de financement en Europe va le
+chercher ailleurs, et ses technologies peuvent partir avec elle. La série fait de la souveraineté un vrai sujet, jusque dans les négociations à
 Bruxelles avec les géants du numérique.
 
 ## Sur TV5MONDE
