@@ -83,7 +83,9 @@ beyond the specialists. If this series inspires vocations, it will have succeede
 
 It does not mean doing everything yourself, or depending on no one. It means knowing how to assess your
 dependencies, weigh them against each other and control their effects. Sovereignty begins where
-dependence is no longer something you simply endure. The series treats this as a subject in its own right, right
+dependence is no longer something you simply endure. It is also an economic matter. A
+startup that cannot find funding in Europe will look for it elsewhere, and its technology may leave with
+it. The series treats sovereignty as a subject in its own right, right
 through to the negotiations in Brussels with the tech giants.
 
 ## On TV5MONDE
