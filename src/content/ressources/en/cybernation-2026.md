@@ -66,9 +66,9 @@ Nobody dreams of a job they have never seen or heard of. Before
 choosing a job, you have to be able to picture yourself in it. In the series, Madeleine negotiates in Brussels,
 Claire handles the press outside the prison and Alexandre repairs the systems. Three jobs, one mission.
 This is a long way from the hooded geek. These are jobs that protect, and people take them up to be
-useful. France is short of cybersecurity professionals, and nobody dreams about a report. A story can do what a report cannot. It makes
-people want to be part of it. If this series inspires
-vocations, it will have succeeded.
+useful. France is short of cybersecurity professionals. I have written reports on the subject, and I know
+that a report rarely makes anyone want to change jobs. A series can. If this one inspires vocations,
+it will have succeeded.
 
 ## Sovereignty means being able to say no
 
