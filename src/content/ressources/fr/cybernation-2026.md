@@ -82,8 +82,9 @@ le monde, bien au-delà des spécialistes. Si cette série fait naître des voca
 Ce n’est pas tout faire soi-même, ni ne dépendre de personne. C’est savoir qualifier ses dépendances,
 les arbitrer et en maîtriser les effets. La souveraineté commence là où la dépendance cesse d’être
 subie. Elle se joue aussi dans l’économie. Une startup qui ne trouve pas de financement en Europe va le
-chercher ailleurs, et ses technologies peuvent partir avec elle. La série fait de la souveraineté un vrai sujet, jusque dans les négociations à
-Bruxelles avec les géants du numérique.
+chercher ailleurs, et ses technologies peuvent partir avec elle. La série en fait un
+vrai sujet, avec le sort de la licorne Cryptalis et les négociations à Bruxelles avec les géants du
+numérique.
 
 ## Sur TV5MONDE
 
@@ -98,5 +99,7 @@ Bruxelles avec les géants du numérique.
   </button>
 </div>
 <p class="video-legende">Le débat du 64’ sur TV5MONDE, avec Tanguy Blum (co-auteur de la série) et Yann Bonnet, mis en ligne le 8 décembre 2026.</p>
+
+Vivement la deuxième saison !
 
 <script is:inline src="/scripts/video-facade.js"></script>

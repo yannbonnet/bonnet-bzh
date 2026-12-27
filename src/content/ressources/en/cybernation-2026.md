@@ -85,8 +85,8 @@ It does not mean doing everything yourself, or depending on no one. It means kno
 dependencies, weigh them against each other and control their effects. Sovereignty begins where
 dependence is no longer something you simply endure. It is also an economic matter. A
 startup that cannot find funding in Europe will look for it elsewhere, and its technology may leave with
-it. The series treats sovereignty as a subject in its own right, right
-through to the negotiations in Brussels with the tech giants.
+it. The series treats this as a subject in its own right, with the fate of the unicorn Cryptalis and the
+negotiations in Brussels with the tech giants.
 
 ## On TV5MONDE
 
@@ -101,5 +101,7 @@ through to the negotiations in Brussels with the tech giants.
   </button>
 </div>
 <p class="video-legende">The 64’ debate on TV5MONDE, with Tanguy Blum (co-author of the series) and Yann Bonnet, posted on 8 December 2026 (in French).</p>
+
+Roll on season two!
 
 <script is:inline src="/scripts/video-facade.js"></script>
