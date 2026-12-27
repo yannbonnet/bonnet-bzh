@@ -73,7 +73,7 @@ France is short of cybersecurity professionals. In 2022, I put a simple idea to 
 2030 “Compétences et métiers d’avenir” (skills and jobs of the future) scheme. Giving universities more
 resources is pointless if nobody enrols on the courses. We also have to work on the imagination. The
 project, TalCyb, was selected. Led by Campus Cyber and supported by France 2030 and the European Union,
-it funded part of this series.
+it funded, among other things, part of this series.
 
 I have written reports on the subject, and I know that a report rarely makes anyone want to change jobs.
 A series can. And it is public service broadcasting that carries it. Radio France speaks to everyone, far
