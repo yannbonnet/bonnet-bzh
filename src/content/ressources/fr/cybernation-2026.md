@@ -56,7 +56,7 @@ derrière, ce sont des humains, ceux qui attaquent, ceux qui subissent et ceux q
 hôpital attaqué, quelques minutes après, on ne sait plus quels traitements ont été prescrits. Les
 conséquences peuvent être dramatiques. Les défenseurs sont des gens
 comme tout le monde. Ils n’ont ni arme ni fausse identité, mais ils se relèvent la nuit et peuvent
-devenir des cibles. En cyber, quand on gagne, il ne se passe rien. C’est pour ça que personne ne
+devenir même parfois des cibles. En cyber, quand on gagne, il ne se passe rien. C’est pour ça que personne ne
 connaît ces gens.
 
 ## Des métiers qui ont du sens
