@@ -40,9 +40,9 @@ cybersecurity community for the team, shared anecdotes and explained what these 
 day. Fiction did the rest. That is the power of
 imagination.
 
-## Everything is invented, yet everything seems real
+## Everything is invented, yet everything seems real,
 
-Even to a professional in the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
+even to a professional in the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
 with staff at ANSSI (the French national cybersecurity agency), the DGSE (the French foreign intelligence
 service) and COMCYBER (the French military cyber command). They wanted to write from the inside, with no
 hooded hacker and no green code raining down. The plot and the love stories are fictional, and that is
@@ -73,7 +73,8 @@ France is short of cybersecurity professionals. In 2022, I put a simple idea to 
 2030 “Compétences et métiers d’avenir” (skills and jobs of the future) scheme. Giving universities more
 resources is pointless if nobody enrols on the courses. We also have to work on the imagination. The
 project, TalCyb, was selected. Led by a consortium coordinated by Campus Cyber and supported by France 2030 and the European Union,
-it funded, among other things, part of this series.
+it helped to fund part of this series, awareness and career guidance activities for secondary school
+pupils, and the creation of new university courses.
 
 I have written briefing notes and reports on the subject, and I know that a report rarely makes anyone want to change jobs.
 A series can. And it is public service broadcasting that carries it. Radio France speaks to everyone, far
