@@ -65,10 +65,17 @@ rend enfin leur travail visible.
 On ne rêve pas d’un métier qu’on n’a jamais vu ni entendu. Avant de
 choisir un métier, il faut pouvoir s’y imaginer. Dans la série, Madeleine négocie à Bruxelles,
 Claire gère la presse devant la prison et Alexandre répare les systèmes. Trois métiers, une mission.
-On est loin du geek à capuche. Ce sont des métiers de protection, et on y entre pour être utile. La France
-manque de professionnels de la cyber. J’ai écrit des rapports sur le sujet, et je sais qu’un rapport
-donne rarement envie de changer de métier. Une série peut le faire. Si celle-ci fait naître des
-vocations, elle aura réussi.
+On est loin du geek à capuche. Ce sont des métiers de protection, et on y entre pour être utile.
+
+La France manque de professionnels de la cyber. En 2022, j’ai défendu une idée simple devant le jury
+France 2030 « Compétences et métiers d’avenir ». Donner plus de moyens aux universités ne sert à rien si
+personne ne s’inscrit aux formations. Il faut aussi travailler l’imaginaire. Le projet, TalCyb, a été
+retenu. Porté par le Campus Cyber et soutenu par France 2030 et l’Union européenne, il a financé une
+partie de cette série.
+
+J’ai écrit des rapports sur le sujet, et je sais qu’un rapport donne rarement envie de changer de
+métier. Une série peut le faire. Et c’est le service public qui la porte. Radio France s’adresse à tout
+le monde, bien au-delà des spécialistes. Si cette série fait naître des vocations, elle aura réussi.
 
 ## La souveraineté, c’est choisir ses dépendances
 

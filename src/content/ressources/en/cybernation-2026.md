@@ -67,9 +67,17 @@ Nobody dreams of a job they have never seen or heard of. Before
 choosing a job, you have to be able to picture yourself in it. In the series, Madeleine negotiates in Brussels,
 Claire handles the press outside the prison and Alexandre repairs the systems. Three jobs, one mission.
 This is a long way from the hooded geek. These are jobs that protect, and people take them up to be
-useful. France is short of cybersecurity professionals. I have written reports on the subject, and I know
-that a report rarely makes anyone want to change jobs. A series can. If this one inspires vocations,
-it will have succeeded.
+useful.
+
+France is short of cybersecurity professionals. In 2022, I put a simple idea to the jury of the France
+2030 “Compétences et métiers d’avenir” (skills and jobs of the future) scheme. Giving universities more
+resources is pointless if nobody enrols on the courses. We also have to work on the imagination. The
+project, TalCyb, was selected. Led by Campus Cyber and supported by France 2030 and the European Union,
+it funded part of this series.
+
+I have written reports on the subject, and I know that a report rarely makes anyone want to change jobs.
+A series can. And it is public service broadcasting that carries it. Radio France speaks to everyone, far
+beyond the specialists. If this series inspires vocations, it will have succeeded.
 
 ## Sovereignty means choosing your dependencies
 
