@@ -58,7 +58,7 @@ human beings, those who attack, those who suffer the attacks and those who defen
 attack, within minutes, nobody knows any more which treatments were prescribed. The consequences can
 be dramatic. The defenders are ordinary people. They
 have no weapon and no false identity, but they get up in the night and can sometimes even become targets. In
-cybersecurity, when you win, nothing happens. That is why nobody knows these people.
+cybersecurity, when you win, nothing happens. This series finally makes their work visible.
 
 ## Jobs with meaning
 
