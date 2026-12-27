@@ -73,7 +73,7 @@ personne ne s’inscrit aux formations. Il faut aussi travailler l’imaginaire.
 retenu. Porté par un consortium coordonné par le Campus Cyber et soutenu par France 2030 et l’Union
 européenne, il a financé notamment une partie de cette série.
 
-J’ai écrit des rapports sur le sujet, et je sais qu’un rapport donne rarement envie de changer de
+J’ai écrit des notes, des rapports sur le sujet, et je sais qu’un rapport donne rarement envie de changer de
 métier. Une série peut le faire. Et c’est le service public qui la porte. Radio France s’adresse à tout
 le monde, bien au-delà des spécialistes. Si cette série fait naître des vocations, elle aura réussi.
 
