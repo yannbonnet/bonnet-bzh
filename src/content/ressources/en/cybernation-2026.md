@@ -70,7 +70,7 @@ useful. France is short of cybersecurity professionals. I have written reports o
 that a report rarely makes anyone want to change jobs. A series can. If this one inspires vocations,
 it will have succeeded.
 
-## Sovereignty means being able to say no
+## Sovereignty means choosing your dependencies
 
 It does not mean doing everything yourself, or depending on no one. It means knowing how to assess your
 dependencies, weigh them against each other and control their effects. Sovereignty begins where
