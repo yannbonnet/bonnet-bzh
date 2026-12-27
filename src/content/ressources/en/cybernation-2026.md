@@ -98,6 +98,6 @@ through to the negotiations in Brussels with the tech giants.
     <span class="video-facade-texte">« Hackeurs, espions, IA, la cyberguerre a-t-elle déjà commencé ? »</span>
   </button>
 </div>
-<p class="video-legende">The 64’ debate on TV5MONDE, with Yann Bonnet and Tanguy Blum (co-author of the series), posted on 8 December 2026 (in French).</p>
+<p class="video-legende">The 64’ debate on TV5MONDE, with Tanguy Blum (co-author of the series) and Yann Bonnet, posted on 8 December 2026 (in French).</p>
 
 <script is:inline src="/scripts/video-facade.js"></script>
