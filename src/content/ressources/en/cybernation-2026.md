@@ -42,7 +42,7 @@ imagination.
 
 ## Everything is invented, yet everything seems real
 
-Even to someone from the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
+Even to a professional in the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
 with staff at ANSSI (the French national cybersecurity agency), the DGSE (the French foreign intelligence
 service) and COMCYBER (the French military cyber command). They wanted to write from the inside, with no
 hooded hacker and no green code raining down. The plot and the love stories are fictional, and that is

@@ -42,7 +42,7 @@ l’imaginaire.
 
 ## Tout est inventé, mais tout semble vrai
 
-Même pour quelqu’un du métier. Tanguy Blum et Antoine Piombino, avec France Lanot, ont passé des mois à
+Même pour un professionnel du domaine. Tanguy Blum et Antoine Piombino, avec France Lanot, ont passé des mois à
 échanger avec les agents de l’ANSSI, de la DGSE et du COMCYBER. Ils ont voulu écrire depuis l’intérieur,
 sans hacker à capuche ni pluie de code vert. L’intrigue et les histoires d’amour sont romancées, et
 c’est leur talent de scénaristes. Les réflexes, les nuits blanches et les rapports de force ne le sont
