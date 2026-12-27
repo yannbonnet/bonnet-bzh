@@ -42,9 +42,10 @@ imagination.
 
 ## Everything is invented, yet everything seems real,
 
-even to a professional in the field. Tanguy Blum and Antoine Piombino, with France Lanot, spent months talking
-with staff at ANSSI (the French national cybersecurity agency), the DGSE (the French foreign intelligence
-service) and COMCYBER (the French military cyber command). They wanted to write from the inside, with no
+even to a professional in the field. The team of scriptwriters, Tanguy Blum and Antoine
+Piombino, with France Lanot, spent months talking with staff at ANSSI (the French national cybersecurity
+agency), the DGSE (the French foreign intelligence service) and COMCYBER (the French military cyber
+command), and with cybersecurity professionals. They wanted to write from the inside, with no
 hooded hacker and no green code raining down. The plot and the love stories are fictional, and that is
 their talent as scriptwriters. The reflexes, the sleepless nights and the power struggles are not. A
 hospital under attack at 2 a.m., such nights do exist. Reality even caught up with the script this

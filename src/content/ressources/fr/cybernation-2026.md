@@ -42,8 +42,9 @@ l’imaginaire.
 
 ## Tout est inventé, mais tout semble vrai,
 
-même pour un professionnel du domaine. Tanguy Blum et Antoine Piombino, avec France Lanot, ont passé des mois à
-échanger avec les agents de l’ANSSI, de la DGSE et du COMCYBER. Ils ont voulu écrire depuis l’intérieur,
+même pour un professionnel du domaine. L’équipe de scénaristes, Tanguy Blum et Antoine Piombino,
+avec France Lanot, a passé des mois à échanger avec les agents de l’ANSSI, de la DGSE, du COMCYBER et
+des professionnels de la cybersécurité. Ils ont voulu écrire depuis l’intérieur,
 sans hacker à capuche ni pluie de code vert. L’intrigue et les histoires d’amour sont romancées, et
 c’est leur talent de scénaristes. Les réflexes, les nuits blanches et les rapports de force ne le sont
 pas. Un hôpital attaqué à 2h du matin, ces nuits-là existent. La réalité a même rattrapé le scénario,
