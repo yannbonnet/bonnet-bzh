@@ -72,8 +72,8 @@ La France manque de professionnels de la cyber. En 2022, j’ai défendu une id�
 France 2030 « Compétences et métiers d’avenir ». Donner plus de moyens aux universités ne sert à rien si
 personne ne s’inscrit aux formations. Il faut aussi travailler l’imaginaire. Le projet, TalCyb, a été
 retenu. Porté par un consortium coordonné par le Campus Cyber et soutenu par France 2030 et l’Union
-européenne, il a contribué à financer en partie cette série, des actions de sensibilisation et
-d’orientation auprès des collégiens et des lycéens, et la création de nouvelles formations à
+européenne, il a contribué à financer en partie cette série, des actions de sensibilisation comme
+« Cyber ta vie » et d’orientation auprès des collégiens / lycéens, et la création de nouvelles formations à
 l’université.
 
 J’ai écrit des notes, des rapports sur le sujet, et je sais qu’un rapport donne rarement envie de changer de
