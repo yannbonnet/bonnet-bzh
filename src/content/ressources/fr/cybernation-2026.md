@@ -51,7 +51,7 @@ de ceux qui travaillent dans la cyber comprennent enfin leur métier.
 
 ## Du concret et des humains
 
-La cyber, ce ne sont pas que des écrans. C’est un hôpital, une prison, une voiture, un téléphone. Et
+La cyber, ce ne sont pas que des écrans. C’est un hôpital, une prison, une voiture, un frigo. Et
 derrière, ce sont des humains, ceux qui attaquent, ceux qui subissent et ceux qui défendent. Dans un
 hôpital attaqué, on ne sait plus quels médicaments ont été prescrits. Les défenseurs sont des gens
 comme tout le monde. Ils n’ont ni arme ni fausse identité, mais ils se relèvent la nuit et peuvent
