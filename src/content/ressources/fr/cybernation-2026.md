@@ -69,7 +69,7 @@ manque de professionnels de la cyber. J’ai écrit des rapports sur le sujet, e
 donne rarement envie de changer de métier. Une série peut le faire. Si celle-ci fait naître des
 vocations, elle aura réussi.
 
-## La souveraineté, c’est pouvoir dire non
+## La souveraineté, c’est choisir ses dépendances
 
 Ce n’est pas tout faire soi-même, ni ne dépendre de personne. C’est savoir qualifier ses dépendances,
 les arbitrer et en maîtriser les effets. La souveraineté commence là où la dépendance cesse d’être
