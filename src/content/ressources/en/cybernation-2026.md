@@ -71,8 +71,9 @@ This is a long way from the hooded geek. These are jobs that protect, and people
 useful.
 
 France is short of cybersecurity professionals. In 2022, I put a simple idea to the jury of the France
-2030 “Compétences et métiers d’avenir” (skills and jobs of the future) scheme. Giving universities more
-resources is pointless if nobody enrols on the courses. We also have to work on the imagination. The
+2030 “Compétences et métiers d’avenir” (skills and jobs of the future) scheme. Universities need more
+resources, but that is pointless if nobody enrols on the courses. This is why we also have to work on the
+imagination. The
 project, TalCyb, was selected. Led by a consortium coordinated by Campus Cyber and supported by France 2030 and the European Union,
 it helped to fund part of this series, awareness activities such as “Cyber ta vie” and career guidance for
 secondary school pupils, and the creation of new university courses.
