@@ -34,8 +34,9 @@ aVerifier: false
 ---
 
 This fiction podcast grew out of my meeting with Bruno Laforestrie, director of development and of the Radio France studio,
-when I was running Campus Cyber. The aim was to make cybersecurity popular and
-its jobs desirable. I helped open doors in the
+when I was running Campus Cyber. I wanted to make cybersecurity jobs
+desirable. Bruno Laforestrie went further and made cybersecurity popular. Many thanks to him and his team.
+I helped open doors in the
 cybersecurity community for the team, shared anecdotes and explained what these jobs are like day to
 day. Fiction did the rest. That is the power of
 imagination.
