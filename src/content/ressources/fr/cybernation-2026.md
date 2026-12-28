@@ -69,8 +69,9 @@ Claire gère la presse devant la prison et Alexandre répare les systèmes. Troi
 On est loin du geek à capuche. Ce sont des métiers de protection, et on y entre pour être utile.
 
 La France manque de professionnels de la cyber. En 2022, j’ai défendu une idée simple devant le jury
-France 2030 « Compétences et métiers d’avenir ». Donner plus de moyens aux universités ne sert à rien si
-personne ne s’inscrit aux formations. Il faut aussi travailler l’imaginaire. Le projet, TalCyb, a été
+France 2030 « Compétences et métiers d’avenir ». Il est nécessaire de donner plus de moyens aux
+universités mais cela ne sert à rien si personne ne s’inscrit aux formations. C’est pourquoi il faut aussi
+travailler l’imaginaire. Le projet, TalCyb, a été
 retenu. Porté par un consortium coordonné par le Campus Cyber et soutenu par France 2030 et l’Union
 européenne, il a contribué à financer en partie cette série, des actions de sensibilisation comme
 « Cyber ta vie » et d’orientation auprès des collégiens / lycéens, et la création de nouvelles formations à
