@@ -35,9 +35,8 @@ aVerifier: false
 
 This fiction podcast grew out of my meeting with Bruno Laforestrie, director of development and of the Radio France studio,
 when I was running Campus Cyber. I wanted to make cybersecurity jobs
-desirable. He did better and made cybersecurity popular. I helped open doors in the community for the
-writers, shared anecdotes and explained what these jobs are like day to day. Fiction did the rest. Many
-thanks to Bruno and his team.
+desirable. He did better and made cybersecurity popular. I helped open doors in the community,
+shared anecdotes and explained what these jobs are like day to day. Fiction did the rest.
 
 ## Everything is invented, yet everything seems real,
 
