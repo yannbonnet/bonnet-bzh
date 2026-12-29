@@ -49,27 +49,6 @@ const destinations: Record<string, string[]> = {
       <label for="depart">Départ</label>
       <input id="depart" name="Départ" type="date" required />
     </p>
-    <p class="champ">
-      <label for="categorie">Catégorie</label>
-      <select id="categorie" name="Catégorie">
-        <option>Peu importe</option>
-        <option>Camping</option>
-        <option>Camping en ville</option>
-      </select>
-    </p>
-    <p class="champ">
-      <label for="hebergement">Hébergement</label>
-      <select id="hebergement" name="Hébergement">
-        <option>Peu importe</option>
-        <option>Hébergement avec salle de bain</option>
-        <option>Hébergement sans salle de bain</option>
-        <option>Emplacement de camping</option>
-      </select>
-    </p>
-    <p class="champ large">
-      <label for="mot">Un mot, d'autres dates possibles (facultatif)</label>
-      <textarea id="mot" name="Message" rows="3"></textarea>
-    </p>
     <p class="large"><button type="submit">Préparer le mail</button></p>
   </form>
 
@@ -99,7 +78,7 @@ const destinations: Record<string, string[]> = {
     font-size: var(--taille-petite);
     font-weight: var(--graisse-demi);
   }
-  input:not([type='checkbox']), select, textarea {
+  input:not([type='checkbox']) {
     width: 100%;
     min-width: 0;
     min-height: 2.75rem;
@@ -110,7 +89,7 @@ const destinations: Record<string, string[]> = {
     color: var(--encre);
     font: inherit;
   }
-  input:focus-visible, select:focus-visible, textarea:focus-visible {
+  input:focus-visible {
     outline: 2px solid var(--encre);
     outline-offset: 2px;
   }

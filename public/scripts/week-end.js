@@ -51,11 +51,7 @@
       `${lieux.length > 1 ? 'Destinations' : 'Destination'} : ${lieux.join(', ')}`,
       `Arrivée : ${enClair(arrivee.value)}`,
       `Départ : ${enClair(depart.value)}`,
-      `Catégorie : ${champ('categorie').value}`,
-      `Hébergement : ${champ('hebergement').value}`,
     ];
-    const mot = champ('mot').value.trim();
-    if (mot) lignes.push('', mot);
 
     texteRecap.textContent = lignes.join('\n');
     etat.textContent = '';
