@@ -51,8 +51,6 @@
       `${lieux.length > 1 ? 'Destinations' : 'Destination'} : ${lieux.join(', ')}`,
       `Arrivée : ${enClair(arrivee.value)}`,
       `Départ : ${enClair(depart.value)}`,
-      `Adultes : ${champ('adultes').value}`,
-      `Enfants : ${champ('enfants').value}`,
       `Catégorie : ${champ('categorie').value}`,
       `Hébergement : ${champ('hebergement').value}`,
     ];
