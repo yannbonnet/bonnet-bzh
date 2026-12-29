@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Page à usage privé : hors navigation, hors sitemap (astro.config.mjs) et
+// noindex. Rien n'est envoyé au serveur ni à un tiers : le script prépare un
+// mail dans la messagerie du visiteur (public/scripts/week-end.js).
+const destinations: Record<string, string[]> = {
+  'Alpes': ['Bourg St Maurice', 'Domaine du lac', 'La Clarée', 'Lac d\'Aiguebelette', 'Val Cenis', 'Vallouise', 'Vanoise - Bozel', 'Vanoise - Champagny'],
+  'Alsace - Vosges': ['Camping de l\'Ill - Colmar (en ville)', 'Forêt des Vosges', 'Strasbourg (en ville)', 'Wattwiller'],
+  'Belgique': ['Ouren', 'Vallée de la Semois - Ardenne'],
+  'Bourgogne - Jura': ['Divonne les Bains', 'Etang de Fouché', 'La Plage Blanche', 'Meursault'],
+  'Bretagne - Normandie': ['Baie du Mont St Michel', 'Calvados - Normandie', 'Douarnenez', 'Les Falaises - Normandie'],
+  'Côte Atlantique': ['Arcachon', 'Ars-en-Ré', 'Chardons Bleus - Ile de Ré', 'Côte Sauvage - Ile de Ré', 'Lac d\'Aureilhan - Mimizan', 'Lac de Carcans', 'Landes Sud', 'Noirmoutier', 'Oléron Les Pins', 'Oléron les Chênes Verts'],
+  'Dordogne - Périgord': ['Beaulieu sur Dordogne', 'Lanmary - Périgord', 'Pays des Bastides', 'Sarlat'],
+  'Drôme - Ardèche': ['Dieulefit', 'Le Moulin', 'Sud Ardèche'],
+  'Espagne': ['Barcelona Pirineos', 'Caminos de Galicia', 'Parque de Doñana'],
+  'Occitanie - Pyrénées': ['Font-Romeu', 'Gorges du Tarn', 'Lac de l\'Uby - Gers', 'Pays de Cordes sur Ciel'],
+  'Paris - Ile de France': ['Paris (en ville)', 'Rambouillet', 'Versailles'],
+  'Pays-Bas': ['De Meinweg', 'De Roos', 'De Veluwe', 'Valkenburg (en ville)'],
+  'Portugal': ['Lagoa de Óbidos'],
+  'Provence-Alpes-Côte-d\'Azur': ['Aix en Provence (en ville)', 'Fontvieille', 'Forêt de Janas', 'Gorges du Verdon', 'Lac de Serre Ponçon'],
+  'Rhône - Auvergne': ['Lac de la Siauve', 'Lyon (en ville)', 'Pays de Condrieu', 'Royat'],
+  'Val de Loire': ['Angers Lac de Maine (en ville)', 'Lac de Rillé', 'Lac de Sillé', 'Les Châteaux', 'Saumur', 'Senonches'],
+};
+---
+
+<BaseLayout lang="fr" title="Week-end" description="Choisis un lieu et des dates." noindex>
+  <h1>Week-end</h1>
+  <p>Choisis un lieu et des dates. Je vérifie s'il y a de la place et je te confirme.</p>
+
+  <form id="week-end" action="mailto:yann@bonnet.bzh?subject=Week-end" method="post" enctype="text/plain">
+    <fieldset class="large">
+      <legend>Destinations (une ou plusieurs)</legend>
+      {Object.entries(destinations).map(([region, lieux]) => (
+        <details>
+          <summary>{region} <span class="compte"></span></summary>
+          {lieux.map((lieu) => (
+            <label class="case"><input type="checkbox" name="Destination" value={lieu} /> {lieu}</label>
+          ))}
+        </details>
+      ))}
+      <p id="erreur-destination" class="erreur" role="alert"></p>
+    </fieldset>
+    <p class="champ">
+      <label for="arrivee">Arrivée</label>
+      <input id="arrivee" name="Arrivée" type="date" required />
+    </p>
+    <p class="champ">
+      <label for="depart">Départ</label>
+      <input id="depart" name="Départ" type="date" required />
+    </p>
+    <p class="champ">
+      <label for="categorie">Catégorie</label>
+      <select id="categorie" name="Catégorie">
+        <option>Peu importe</option>
+        <option>Camping</option>
+        <option>Camping en ville</option>
+      </select>
+    </p>
+    <p class="champ">
+      <label for="hebergement">Hébergement</label>
+      <select id="hebergement" name="Hébergement">
+        <option>Peu importe</option>
+        <option>Hébergement avec salle de bain</option>
+        <option>Hébergement sans salle de bain</option>
+        <option>Emplacement de camping</option>
+      </select>
+    </p>
+    <p class="champ large">
+      <label for="mot">Un mot, d'autres dates possibles (facultatif)</label>
+      <textarea id="mot" name="Message" rows="3"></textarea>
+    </p>
+    <p class="large"><button type="submit">Préparer le mail</button></p>
+  </form>
+
+  <section id="recap" hidden tabindex="-1" aria-labelledby="recap-titre">
+    <h2 id="recap-titre">Ton choix</h2>
+    <p>Ta messagerie s'ouvre avec ce texte. Il reste à l'envoyer. Si rien ne s'ouvre, copie-le et envoie-le-moi par message.</p>
+    <pre id="recap-texte"></pre>
+    <p><button type="button" id="copier">Copier le texte</button> <span id="copie-etat" role="status"></span></p>
+  </section>
+
+  <script is:inline src="/scripts/week-end.js" defer></script>
+</BaseLayout>
+
+<style>
+  form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espace-2) var(--espace-3);
+    margin-block-start: var(--espace-3);
+  }
+  form p { margin: 0; min-width: 0; }
+  .large { grid-column: 1 / -1; }
+  label {
+    display: block;
+    margin-block-end: 0.25rem;
+    font-family: var(--police-titres);
+    font-size: var(--taille-petite);
+    font-weight: var(--graisse-demi);
+  }
+  input:not([type='checkbox']), select, textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: var(--espace-1);
+    border: 1px solid var(--ardoise-3);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--encre);
+    font: inherit;
+  }
+  input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--encre);
+    outline-offset: 2px;
+  }
+  fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  legend {
+    padding: 0;
+    margin-block-end: 0.25rem;
+    font-family: var(--police-titres);
+    font-size: var(--taille-petite);
+    font-weight: var(--graisse-demi);
+  }
+  details { border-block-start: 1px solid var(--papier-3); }
+  summary { padding-block: var(--espace-1); cursor: pointer; }
+  .compte { font-family: var(--police-mono); font-size: var(--taille-petite); }
+  .case {
+    margin: 0;
+    padding-block: 0.4rem;
+    padding-inline-start: var(--espace-3);
+    font-family: var(--police-corps);
+    font-size: 1rem;
+    font-weight: var(--graisse-normale);
+  }
+  .erreur { color: var(--fer); }
+  button {
+    min-height: 2.75rem;
+    padding: var(--espace-1) var(--espace-3);
+    border: 1px solid var(--ardoise);
+    border-radius: 2px;
+    background: var(--ardoise);
+    color: var(--papier);
+    font-family: var(--police-titres);
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  button:hover { background: var(--ardoise-2); }
+  button:focus-visible { outline-color: var(--encre); }
+  pre {
+    padding: var(--espace-2);
+    background: var(--papier-2);
+    font-family: var(--police-corps);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+</style>
