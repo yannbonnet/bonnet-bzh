@@ -30,7 +30,7 @@ const destinations: Record<string, string[]> = {
 
   <form id="week-end" action="mailto:yann@bonnet.bzh?subject=Week-end" method="post" enctype="text/plain">
     <fieldset class="large">
-      <legend>Destinations (une ou plusieurs)</legend>
+      <legend>Destinations</legend>
       {Object.entries(destinations).map(([region, lieux]) => (
         <details>
           <summary>{region} <span class="compte"></span></summary>
