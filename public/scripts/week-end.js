@@ -34,7 +34,7 @@
   arrivee.addEventListener('change', () => {
     if (!arrivee.value) return;
     depart.min = iso(jour(arrivee.value, 1));
-    // 20 nuits au plus, comme dans le moteur de Huttopia.
+    // 20 nuits au plus.
     depart.max = iso(jour(arrivee.value, 20));
     if (depart.value && (depart.value < depart.min || depart.value > depart.max)) depart.value = '';
   });
