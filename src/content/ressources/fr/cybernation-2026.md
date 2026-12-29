@@ -35,9 +35,9 @@ aVerifier: false
 
 Ce podcast fictionné est né de ma rencontre avec Bruno Laforestrie, directeur du développement et du studio Radio France,
 quand je dirigeais le Campus Cyber. Je voulais rendre les métiers de la cybersécurité
-désirables. Il a fait mieux, il a rendu la cyber populaire. J’ai contribué à ouvrir des portes de
-l’écosystème, raconté des anecdotes et expliqué le quotidien de ces métiers. La fiction a
-fait le reste.
+désirables. Bruno, avec l’idée de ce podcast, a fait mieux, il a rendu la cyber populaire. J’ai
+contribué à aider l’équipe à rencontrer des professionnels de la cyber, raconté des anecdotes et
+expliqué le quotidien de ces métiers. La fiction a fait le reste.
 
 ## Tout est inventé, mais tout semble vrai,
 
