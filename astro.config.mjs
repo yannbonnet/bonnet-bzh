@@ -81,7 +81,8 @@ export default defineConfig({
       // filtre n'a pas accès aux collections de contenu à ce stade du build) ;
       // la balise noindex de la page, elle, est correcte et dynamique — c'est
       // elle qui empêche réellement l'indexation, indépendamment du sitemap.
-      filter: (page) => !page.includes('/404/'),
+      // /week-end/ : page à usage privé, noindex, volontairement non listée.
+      filter: (page) => !page.includes('/404/') && !page.includes('/week-end/'),
       serialize(item) {
         const pathname = new URL(item.url).pathname;
         const fichier = fichierPourChemin(pathname);

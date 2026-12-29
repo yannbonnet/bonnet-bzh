@@ -1,0 +1,136 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Page à usage privé : hors navigation, hors sitemap (astro.config.mjs) et
+// noindex. Rien n'est envoyé au serveur ni à un tiers : le script prépare un
+// mail dans la messagerie du visiteur (public/scripts/week-end.js).
+const destinations: Record<string, string[]> = {
+  'Alpes': ['Aiguebelette', 'Bourg-Saint-Maurice', 'La Clarée', 'Val Cenis', 'Vallouise', 'Vanoise - Bozel', 'Vanoise - Champagny'],
+  'Alsace et Vosges': ['Colmar', 'Forêt des Vosges', 'Strasbourg', 'Wattwiller'],
+  'Bourgogne et Jura': ['Divonne-les-Bains', 'Étang de Fouché', 'La Plage Blanche', 'Meursault'],
+  'Bretagne et Normandie': ['Baie du Mont-Saint-Michel', 'Calvados - Normandie', 'Douarnenez', 'Les Falaises'],
+  'Côte atlantique': ['Arcachon', 'Île de Ré', "Île d'Oléron", "Lac d'Aureilhan - Mimizan", 'Lac de Carcans', 'Landes Sud', 'Noirmoutier'],
+  'Dordogne et Périgord': ['Beaulieu-sur-Dordogne', 'Lanmary - Périgord', 'Pays des Bastides', 'Sarlat'],
+  'Drôme et Ardèche': ['Dieulefit', 'Le Moulin', 'Sud Ardèche'],
+  'Occitanie et Pyrénées': ['Font-Romeu', 'Gorges du Tarn', "Lac de l'Uby", 'Pays de Cordes-sur-Ciel'],
+  'Provence et Alpes du Sud': ['Aix-en-Provence', 'Fontvieille', 'Forêt de Janas', 'Gorges du Verdon', 'Lac de Serre-Ponçon'],
+  'Région parisienne': ['Paris', 'Rambouillet', 'Versailles'],
+  'Rhône et Auvergne': ['Lac de la Siauve', 'Lyon', 'Pays de Condrieu', 'Royat'],
+  'Val de Loire': ['Angers - Lac de Maine', 'Lac de Rillé', 'Lac de Sillé', 'Les Châteaux', 'Saumur', 'Senonches'],
+  'Belgique': ['Ouren', 'Vallée de la Semois - Ardenne'],
+  'Espagne': ['Barcelona Pirineos', 'Caminos de Galicia', 'Parque de Doñana'],
+  'Pays-Bas': ['De Meinweg', 'De Roos', 'De Veluwe', 'Valkenburg - Maastricht'],
+  'Portugal': ['Lagoa de Óbidos'],
+};
+---
+
+<BaseLayout lang="fr" title="Week-end" description="Choisis un lieu et des dates." noindex>
+  <h1>Week-end</h1>
+  <p>Choisis un lieu Huttopia et des dates. Je vérifie s'il y a de la place et je te confirme.</p>
+
+  <form id="week-end" action="mailto:yann@bonnet.bzh?subject=Week-end" method="post" enctype="text/plain">
+    <p class="champ large">
+      <label for="destination">Destination</label>
+      <select id="destination" name="Destination" required>
+        <option value="">Choisir un lieu</option>
+        {Object.entries(destinations).map(([region, lieux]) => (
+          <optgroup label={region}>
+            {lieux.map((lieu) => <option value={lieu}>{lieu}</option>)}
+          </optgroup>
+        ))}
+      </select>
+    </p>
+    <p class="champ">
+      <label for="arrivee">Arrivée</label>
+      <input id="arrivee" name="Arrivée" type="date" required />
+    </p>
+    <p class="champ">
+      <label for="depart">Départ</label>
+      <input id="depart" name="Départ" type="date" required />
+    </p>
+    <p class="champ">
+      <label for="adultes">Adultes</label>
+      <input id="adultes" name="Adultes" type="number" min="1" max="6" value="2" required />
+    </p>
+    <p class="champ">
+      <label for="enfants">Enfants</label>
+      <input id="enfants" name="Enfants" type="number" min="0" max="5" value="0" required />
+    </p>
+    <p class="champ large">
+      <label for="hebergement">Hébergement</label>
+      <select id="hebergement" name="Hébergement">
+        <option>Peu importe</option>
+        <option>Chalet ou cabane en bois</option>
+        <option>Tente en bois et toile</option>
+        <option>Emplacement de camping</option>
+      </select>
+    </p>
+    <p class="champ large">
+      <label for="mot">Un mot, d'autres dates possibles (facultatif)</label>
+      <textarea id="mot" name="Message" rows="3"></textarea>
+    </p>
+    <p class="large"><button type="submit">Préparer le mail</button></p>
+  </form>
+
+  <section id="recap" hidden tabindex="-1" aria-labelledby="recap-titre">
+    <h2 id="recap-titre">Ton choix</h2>
+    <p>Ta messagerie s'ouvre avec ce texte. Il reste à l'envoyer. Si rien ne s'ouvre, copie-le et envoie-le-moi par message.</p>
+    <pre id="recap-texte"></pre>
+    <p><button type="button" id="copier">Copier le texte</button> <span id="copie-etat" role="status"></span></p>
+  </section>
+
+  <script is:inline src="/scripts/week-end.js" defer></script>
+</BaseLayout>
+
+<style>
+  form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espace-2) var(--espace-3);
+    margin-block-start: var(--espace-3);
+  }
+  form p { margin: 0; min-width: 0; }
+  .large { grid-column: 1 / -1; }
+  label {
+    display: block;
+    margin-block-end: 0.25rem;
+    font-family: var(--police-titres);
+    font-size: var(--taille-petite);
+    font-weight: var(--graisse-demi);
+  }
+  input, select, textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 2.75rem;
+    padding: var(--espace-1);
+    border: 1px solid var(--ardoise-3);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--encre);
+    font: inherit;
+  }
+  input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--encre);
+    outline-offset: 2px;
+  }
+  button {
+    min-height: 2.75rem;
+    padding: var(--espace-1) var(--espace-3);
+    border: 1px solid var(--ardoise);
+    border-radius: 2px;
+    background: var(--ardoise);
+    color: var(--papier);
+    font-family: var(--police-titres);
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  button:hover { background: var(--ardoise-2); }
+  button:focus-visible { outline-color: var(--encre); }
+  pre {
+    padding: var(--espace-2);
+    background: var(--papier-2);
+    font-family: var(--police-corps);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+</style>
