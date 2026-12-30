@@ -1,5 +1,10 @@
-# Redirection du www vers l'apex
 RewriteEngine On
+
+# Fichier d'état du déploiement (scripts/deploiement-sftp.mjs) : utile au
+# déploiement seul, il n'a pas à être lisible depuis le web.
+RewriteRule ^\.ftp-deploy-sync-state\.json$ - [R=404,L]
+
+# Redirection du www vers l'apex
 RewriteCond %{HTTP_HOST} ^www\.bonnet\.bzh$ [NC]
 RewriteRule ^(.*)$ https://bonnet.bzh/$1 [R=301,L]
 
@@ -35,6 +40,9 @@ ErrorDocument 404 /404.html
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
+  # HSTS : le navigateur n'utilise plus que HTTPS pendant six mois. Sans
+  # includeSubDomains, qui engagerait aussi genea.bonnet.bzh.
+  Header always set Strict-Transport-Security "max-age=15552000"
   # 'unsafe-inline' sur style-src uniquement : Astro compile les styles de
   # composants en balises <style> intégrées à chaque page (pas de contenu
   # tiers, pas de script) ; script-src reste strict, sans exception, puisque
