@@ -1,0 +1,14 @@
+name: Relevé des clés SSH OVH (temporaire)
+on:
+  push:
+    branches: [claude/project-thread-ebur14]
+permissions: {}
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          ssh -V; node --version
+          for h in ftp.cluster011.hosting.ovh.net ssh.cluster011.hosting.ovh.net; do
+            ssh-keyscan -T 15 -p 22 $h || true
+          done
