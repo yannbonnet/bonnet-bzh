@@ -1,0 +1,5 @@
+# Clés d'hôte SFTP de l'hébergement OVH (cluster011), relevées le 31 décembre 2026
+# depuis un runner GitHub. Si OVH les change, le déploiement s'arrête : vérifier les
+# nouvelles clés auprès d'OVH avant de les remplacer ici.
+ovh-hebergement ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC62Vt9qrfudPUEbUQWOUlgxxWcG4a8Bp0fnL22ZutiEPzGiLPxsvffXvvSacspqzKgd+V5+Kxxx2IXqsocPIDeL0/YkSrPPeJtvUsTL8GXBd1Hyew1OPb0Z9ua+EvCRqeT4/zIVE62IqlyjW7E7eoYec/uSvd/o+OyoQ8OwgpUlWTw3asNIzKCaSdh4/Hl0okRuLxqTnhfgVYD+jX4ETlnmT+w9V/p3+fgBpubiqtOLZui7WXVGWOV8HkhEcZWZc9VwlXr6oQzwccfo1Ho1j/3xpnace6k9RLPakRKxLR/aAjW6hLqbOgYs3IkwVtxfPmp5fZ3yt52/W/nKMSeWWh5G4sFBmfY+vU+MOgW9FpZ4E+iqOqidJkLv+oukVPWCFcY7dXCrFW896zrwoUx+ucDp7Ae2YNGvDtPIO0ygNzklpHb3sXOpBdA/ZZ5GSNdwGKlYzMHR29WJ80o8CSeVb7/j5wHGyfrrbbvV/BY/OAjeCUhLl4qUX3E0hrerniut32KhSin/es/NP56Onvi47239AHjTze5Hv5nwkOHIMIzOsPlAOLF9XG8+kLIuoauxOpguAbOslQvr7Mf0iuu9F7/DvUtESKliY2BJYE/rU2/Ov6L/3yPUjygJTt59urgQKq6MZ3fU5LHC1GR/A5/8tl/mg270yevC9ZoOnosFEKFqQ==
+ovh-hebergement ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICb44OKWNceWcBGahkjyIVJzTzM/ynaGWD27IJQ6l4EU
