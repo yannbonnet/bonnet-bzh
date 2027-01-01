@@ -90,6 +90,18 @@ startup that cannot find funding in Europe will look for it elsewhere, and its t
 it. The series treats this as a subject in its own right, with the fate of the unicorn Cryptalis and the
 negotiations in Brussels with the tech giants.
 
+## On France Inter
+
+![Visual for the France Inter interview, with portraits of Yann Bonnet and Marion L’Hour in front of the artwork of the Cybernation series.](../../../assets/cybernation/interview-france-inter.jpeg)
+
+<div class="video">
+  <button type="button" class="video-facade" data-video-facade data-video-id="xrCFfQd9jQc" data-video-titre="Cybernation sur France Inter - Yann Bonnet au micro de Marion L’Hour">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+    <span class="video-facade-texte">Yann Bonnet interviewed by Marion L’Hour</span>
+  </button>
+</div>
+<p class="video-legende">Marion L’Hour’s interview with Yann Bonnet on France Inter, 1 January 2027 (in French).</p>
+
 ## On TV5MONDE
 
 ![Selfie of three smiling people on a television set, with Yann Bonnet in the centre. Behind them, a screen about cybersecurity.](../../../assets/cybernation/plateau-tv5monde.jpeg)

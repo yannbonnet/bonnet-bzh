@@ -89,6 +89,18 @@ chercher ailleurs, et ses technologies peuvent partir avec elle. La série en fa
 vrai sujet, avec le sort de la licorne Cryptalis et les négociations à Bruxelles avec les géants du
 numérique.
 
+## Sur France Inter
+
+![Visuel de l’interview sur France Inter, avec les portraits de Yann Bonnet et de Marion L’Hour devant l’illustration de la série Cybernation.](../../../assets/cybernation/interview-france-inter.jpeg)
+
+<div class="video">
+  <button type="button" class="video-facade" data-video-facade data-video-id="xrCFfQd9jQc" data-video-titre="Cybernation sur France Inter - Yann Bonnet au micro de Marion L’Hour">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+    <span class="video-facade-texte">Yann Bonnet au micro de Marion L’Hour</span>
+  </button>
+</div>
+<p class="video-legende">L’interview de Yann Bonnet par Marion L’Hour sur France Inter, 1er janvier 2027.</p>
+
 ## Sur TV5MONDE
 
 ![Selfie de trois personnes souriantes sur un plateau de télévision, avec Yann Bonnet au centre. Derrière elles, un écran sur la cybersécurité.](../../../assets/cybernation/plateau-tv5monde.jpeg)
